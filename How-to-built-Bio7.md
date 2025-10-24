@@ -5,7 +5,7 @@ To built Bio7:
 
 * For the built Eclipse must be installed locally (please use this distribution: Eclipse IDE for RCP and RAP Developers).
 
-* Download and install Java 25 JDK (Adoptium JDK can be downloaded here: https://adoptium.net/) for Eclipse.
+* Download and install Java 25 JDK for Eclipse (Adoptium JDK can be downloaded here: https://adoptium.net/).
 
 * Download and install the latest Maven release (https://maven.apache.org/).
 
