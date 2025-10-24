@@ -31,7 +31,7 @@ For Windows and Linux just copy the JDK to the Bio7 installation folder. For Mac
 For more information about the -vm option which points to a JDK, see: https://wiki.eclipse.org/Eclipse.ini
 Developing an Testing Bio7 with Eclipse:
 
-### Start for testing and development
+### Start within Eclipse for testing and development
 
 To start Bio7 within Eclipse for testing and development navigate to the com.eco.bio7.product plugin and open the Bio7.product file. Then execute the "Launch an Eclipse application" action.
 
