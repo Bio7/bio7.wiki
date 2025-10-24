@@ -5,7 +5,7 @@ To built Bio7:
 
 * For the built Eclipse must be installed locally (please use this distribution: Eclipse IDE for RCP and RAP Developers).
 
-* Download and install Java 25 JDK (Adoptium JDK can be downloaded here: https://adoptium.net/).
+* Download and install Java 25 JDK (Adoptium JDK can be downloaded here: https://adoptium.net/) for Eclipse.
 
 * Download and install the latest Maven release (https://maven.apache.org/).
 
@@ -22,7 +22,10 @@ After download unpack the jdk and rename the top folder to 'jdk'
 
 The Bio7 built is now available in the com.eco.bio7.product plugin (in the targets/products folder - refresh the folder if not visible!).
 
-If a JDK was not bundled by a built (see above): To start Bio7 after a successful built a JDK is required. In the Bio7.ini file (can be opened with a text editor) a default path is given which points to an embedded local JDK. Just copy a JDK to the given location to start Bio7 (rename the top folder to 'jdk').
+If a JDK was not bundled with a built (see above): To start Bio7 after a successful built a JDK is required. 
+
+In the Bio7.ini file (can be opened with a text editor) a default path is given which points to an embedded local JDK. Just copy a JDK to the given location to start Bio7 (rename the top folder to 'jdk').
+
 For Windows and Linux just copy the JDK to the Bio7 installation folder. For MacOSX copy the JDK to the "Contents/MacOS" folder (visible after right-click on the Bio7.app and the "Show Package Contents" action).
 
 For more information about the -vm option which points to a JDK, see: https://wiki.eclipse.org/Eclipse.ini
