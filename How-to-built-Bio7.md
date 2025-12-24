@@ -11,7 +11,7 @@ To built Bio7:
 
 * Import all Plugins and Features from the bio7 Git repository (https://github.com/Bio7/bio7).
 
-* To bundle a JDK with your built download a JDK and copy it to the OS specific folder of this feature: https://github.com/Bio7/bio7/tree/master/com.eco.bio7.jdk - Unpack the jdk in the specific OS folder and rename the top folder of the unpacked JDK to 'jdk'.
+* To bundle automatically a JDK with your built download a JDK and copy it to the OS specific folder of this feature: https://github.com/Bio7/bio7/tree/master/com.eco.bio7.jdk - Unpack the jdk in the specific OS folder and rename the top folder of the unpacked JDK to 'jdk'.
 
 * Expand the com.eco.bio7.targetplatform plugin. Execute "Set as Active Target Platform" and then execute "Reload Target Platform". See also: https://www.vogella.com/tutorials/EclipseTargetPlatform/article.html
 
